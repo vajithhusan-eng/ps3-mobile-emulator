@@ -1,48 +1,34 @@
-# OS / editor
+# OS/editor
 .DS_Store
 Thumbs.db
-.vscode/
 .idea/
-*.iml
+.vscode/
 *.swp
-*.swo
-*~
-
-# Secrets / env
-.env
-.env.*
-!.env.example
-*.pem
-*.key
 
 # Python
 __pycache__/
 *.py[cod]
-*.egg-info/
-.venv/
-venv/
 .pytest_cache/
 .ruff_cache/
-.mypy_cache/
-.coverage
-htmlcov/
+.venv/
 
 # Node
 node_modules/
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-.pnpm-store/
 dist/
 
-# Flutter / Dart
-.dart_tool/
-.flutter-plugins
-.flutter-plugins-dependencies
-.packages
+# Android / emulator builds
+upstream/
+*.apk
+*.aab
+*.keystore
+*.jks
+local.properties
+.gradle/
 build/
+.cxx/
+.externalNativeBuild/
+captures/
+output-metadata.json
 
-# Logs / temp
+# Logs
 *.log
-tmp/
-.temp/
